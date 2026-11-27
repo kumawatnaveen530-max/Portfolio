@@ -277,6 +277,10 @@ h1 .line:nth-child(2) span { animation-delay: .4s; }
   background: var(--white); border-radius: 22px; overflow: hidden;
   border: 1px solid rgba(14, 27, 77, .08);
   transition: transform .4s var(--ease), box-shadow .4s var(--ease);
+   display:flex;
+   justify-content:center;
+   align-item:center;
+   flex-wrap:wrap;
 }
 .card:nth-child(2), .card:nth-child(6) { --c: var(--turquoise); }
 .card:nth-child(3) { --c: var(--marigold); --ic: var(--ink); }
@@ -289,6 +293,7 @@ h1 .line:nth-child(2) span { animation-delay: .4s; }
     radial-gradient(circle, rgba(255, 255, 255, .15) 0 9px, transparent 10px);
   background-size: 30px 30px; background-position: 0 0, 15px 15px;
   transition: background-position 1s var(--ease);
+   
 }
 .card:hover .card-top { background-position: 30px 30px, 45px 45px; }
 .card-icon {
